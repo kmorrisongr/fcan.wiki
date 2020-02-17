@@ -9,9 +9,9 @@
 * [Dimension Reduction](https://github.com/kmorrisongr/fcan/wiki/Doc:-Dimension-Reduction)
 * [Feature Filtering](https://github.com/kmorrisongr/fcan/wiki/Doc:-Feature-Filtering)
 * Feature Selection (WIP)
-* Graphical Output
-* Helper Functions
-* Config Files
-* Multi-Fc Functions
-* Statistical Modeling
-* Statistical Testing
+* [Graphical Output](https://github.com/kmorrisongr/fcan/wiki/Doc:-Graphical-Output)
+* [Helper Functions](https://github.com/kmorrisongr/fcan/wiki/Doc:-Helper-Functions)
+* [Config Files](https://github.com/kmorrisongr/fcan/wiki/Doc:-Config-Files)
+* [Multi Fc Functions](https://github.com/kmorrisongr/fcan/wiki/Doc:-Multi-Fc-Functions)
+* [Statistical Modeling](https://github.com/kmorrisongr/fcan/wiki/Doc:-Statistical-Modeling)
+* [Statistical Testing](https://github.com/kmorrisongr/fcan/wiki/Doc:-Statistical-Testing)
