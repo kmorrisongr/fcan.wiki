@@ -1,5 +1,5 @@
 ## Starting Out
-* [Installation]
+* [Installation](https://github.com/kmorrisongr/fcan/wiki/Installation)
 * [Introduction]
 
 ## Documentation
