@@ -6,9 +6,9 @@
 * [Common Utilities](https://github.com/kmorrisongr/fcan/wiki/Doc:-Common-Utilities)
 * [Custom Functions](https://github.com/kmorrisongr/fcan/wiki/Doc:-Custom-Functions)
 * [Data Cleaning](https://github.com/kmorrisongr/fcan/wiki/Doc:-Data-Cleaning)
-* Dimension Reduction
-* Feature Filtering
-* Feature Selection
+* [Dimension Reduction](https://github.com/kmorrisongr/fcan/wiki/Doc:-Dimension-Reduction)
+* [Feature Filtering](https://github.com/kmorrisongr/fcan/wiki/Doc:-Feature-Filtering)
+* Feature Selection (WIP)
 * Graphical Output
 * Helper Functions
 * Config Files
