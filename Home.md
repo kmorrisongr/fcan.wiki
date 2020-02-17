@@ -4,7 +4,7 @@
 
 ## Documentation
 * [Common Utilities](https://github.com/kmorrisongr/fcan/wiki/Doc:-Common-Utilities)
-* [Custom Functions]
+* [Custom Functions](https://github.com/kmorrisongr/fcan/wiki/Doc:-Custom-Functions)
 * [Data Cleaning]
 * Dimension Reduction
 * Feature Filtering
